@@ -1,0 +1,243 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.nfcpulseras.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- Permisos de Internet -->
+12    <uses-permission android:name="android.permission.INTERNET" />
+12-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:6:5-67
+12-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:6:22-64
+13    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+13-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:7:5-79
+13-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:7:22-76
+14
+15    <!-- Permisos de NFC -->
+16    <uses-permission android:name="android.permission.NFC" />
+16-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:10:5-62
+16-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:10:22-59
+17
+18    <uses-feature
+18-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:11:5-13:36
+19        android:name="android.hardware.nfc"
+19-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:12:9-44
+20        android:required="false" />
+20-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:13:9-33
+21
+22    <permission
+22-->[androidx.core:core:1.12.0] /home/xtendoo/.gradle/caches/transforms-3/808f25e33273cf777e1c687f415f5885/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+23        android:name="com.nfcpulseras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->[androidx.core:core:1.12.0] /home/xtendoo/.gradle/caches/transforms-3/808f25e33273cf777e1c687f415f5885/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+24        android:protectionLevel="signature" />
+24-->[androidx.core:core:1.12.0] /home/xtendoo/.gradle/caches/transforms-3/808f25e33273cf777e1c687f415f5885/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+25
+26    <uses-permission android:name="com.nfcpulseras.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->[androidx.core:core:1.12.0] /home/xtendoo/.gradle/caches/transforms-3/808f25e33273cf777e1c687f415f5885/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+26-->[androidx.core:core:1.12.0] /home/xtendoo/.gradle/caches/transforms-3/808f25e33273cf777e1c687f415f5885/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+27
+28    <application
+28-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:15:5-79:19
+29        android:name="com.nfcpulseras.app.NFCApp"
+29-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:16:9-31
+30        android:allowBackup="true"
+30-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:17:9-35
+31        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+31-->[androidx.core:core:1.12.0] /home/xtendoo/.gradle/caches/transforms-3/808f25e33273cf777e1c687f415f5885/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+32        android:dataExtractionRules="@xml/data_extraction_rules"
+32-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:18:9-65
+33        android:debuggable="true"
+34        android:extractNativeLibs="true"
+35        android:fullBackupContent="@xml/backup_rules"
+35-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:19:9-54
+36        android:icon="@mipmap/ic_launcher"
+36-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:20:9-43
+37        android:label="@string/app_name"
+37-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:21:9-41
+38        android:roundIcon="@mipmap/ic_launcher_round"
+38-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:22:9-54
+39        android:supportsRtl="true"
+39-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:23:9-35
+40        android:testOnly="true"
+41        android:theme="@style/Theme.NFCPulserasApp"
+41-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:24:9-52
+42        android:usesCleartextTraffic="true" >
+42-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:25:9-44
+43
+44        <!-- Actividad principal de Login -->
+45        <activity
+45-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:29:9-37:20
+46            android:name="com.nfcpulseras.app.ui.LoginActivity"
+46-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:30:13-45
+47            android:exported="true"
+47-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:31:13-36
+48            android:screenOrientation="portrait" >
+48-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:32:13-49
+49            <intent-filter>
+49-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:33:13-36:29
+50                <action android:name="android.intent.action.MAIN" />
+50-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:34:17-69
+50-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:34:25-66
+51
+52                <category android:name="android.intent.category.LAUNCHER" />
+52-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:35:17-77
+52-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:35:27-74
+53            </intent-filter>
+54        </activity>
+55
+56        <!-- Actividad de Administrador -->
+57        <activity
+57-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:40:9-44:62
+58            android:name="com.nfcpulseras.app.ui.AdminActivity"
+58-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:41:13-45
+59            android:exported="false"
+59-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:42:13-37
+60            android:parentActivityName="com.nfcpulseras.app.ui.LoginActivity"
+60-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:44:13-59
+61            android:screenOrientation="portrait" />
+61-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:43:13-49
+62
+63        <!-- Actividad de Taquilla -->
+64        <activity
+64-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:47:9-51:62
+65            android:name="com.nfcpulseras.app.ui.TaquillaActivity"
+65-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:48:13-48
+66            android:exported="false"
+66-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:49:13-37
+67            android:parentActivityName="com.nfcpulseras.app.ui.LoginActivity"
+67-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:51:13-59
+68            android:screenOrientation="portrait" />
+68-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:50:13-49
+69
+70        <!-- Actividad de Camarero -->
+71        <activity
+71-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:54:9-70:20
+72            android:name="com.nfcpulseras.app.ui.CamareroActivity"
+72-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:55:13-48
+73            android:exported="true"
+73-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:56:13-36
+74            android:launchMode="singleTop"
+74-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:59:13-43
+75            android:parentActivityName="com.nfcpulseras.app.ui.LoginActivity"
+75-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:58:13-59
+76            android:screenOrientation="portrait" >
+76-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:57:13-49
+77
+78            <!-- Intent filter para NFC -->
+79            <intent-filter>
+79-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:61:13-66:29
+80                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
+80-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:62:17-77
+80-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:62:25-74
+81                <action android:name="android.nfc.action.TAG_DISCOVERED" />
+81-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:63:17-76
+81-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:63:25-73
+82                <action android:name="android.nfc.action.TECH_DISCOVERED" />
+82-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:64:17-77
+82-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:64:25-74
+83
+84                <category android:name="android.intent.category.DEFAULT" />
+84-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:65:17-76
+84-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:65:27-73
+85            </intent-filter>
+86
+87            <meta-data
+87-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:67:13-69:59
+88                android:name="android.nfc.action.TECH_DISCOVERED"
+88-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:68:17-66
+89                android:resource="@xml/nfc_tech_filter" />
+89-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:69:17-56
+90        </activity>
+91
+92        <!-- Actividad de Registro -->
+93        <activity
+93-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:73:9-77:62
+94            android:name="com.nfcpulseras.app.ui.RegisterActivity"
+94-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:74:13-48
+95            android:exported="false"
+95-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:75:13-37
+96            android:parentActivityName="com.nfcpulseras.app.ui.LoginActivity"
+96-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:77:13-59
+97            android:screenOrientation="portrait" />
+97-->/home/xtendoo/Descargas/NFCAPK-main (1)/NFCAPK-main/android-native-app/app/src/main/AndroidManifest.xml:76:13-49
+98
+99        <provider
+99-->[androidx.emoji2:emoji2:1.2.0] /home/xtendoo/.gradle/caches/transforms-3/8262367a11bda1b4b9cedc24dd567015/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+100            android:name="androidx.startup.InitializationProvider"
+100-->[androidx.emoji2:emoji2:1.2.0] /home/xtendoo/.gradle/caches/transforms-3/8262367a11bda1b4b9cedc24dd567015/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+101            android:authorities="com.nfcpulseras.app.androidx-startup"
+101-->[androidx.emoji2:emoji2:1.2.0] /home/xtendoo/.gradle/caches/transforms-3/8262367a11bda1b4b9cedc24dd567015/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+102            android:exported="false" >
+102-->[androidx.emoji2:emoji2:1.2.0] /home/xtendoo/.gradle/caches/transforms-3/8262367a11bda1b4b9cedc24dd567015/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+103            <meta-data
+103-->[androidx.emoji2:emoji2:1.2.0] /home/xtendoo/.gradle/caches/transforms-3/8262367a11bda1b4b9cedc24dd567015/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+104                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+104-->[androidx.emoji2:emoji2:1.2.0] /home/xtendoo/.gradle/caches/transforms-3/8262367a11bda1b4b9cedc24dd567015/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+105                android:value="androidx.startup" />
+105-->[androidx.emoji2:emoji2:1.2.0] /home/xtendoo/.gradle/caches/transforms-3/8262367a11bda1b4b9cedc24dd567015/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+106            <meta-data
+106-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/xtendoo/.gradle/caches/transforms-3/26f82cc556b85edf093ffa444eb9b396/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+107                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+107-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/xtendoo/.gradle/caches/transforms-3/26f82cc556b85edf093ffa444eb9b396/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+108                android:value="androidx.startup" />
+108-->[androidx.lifecycle:lifecycle-process:2.7.0] /home/xtendoo/.gradle/caches/transforms-3/26f82cc556b85edf093ffa444eb9b396/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+109            <meta-data
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+110                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+111                android:value="androidx.startup" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+112        </provider>
+113
+114        <service
+114-->[androidx.room:room-runtime:2.6.1] /home/xtendoo/.gradle/caches/transforms-3/d4b871677f7ca84824579a1962dd46ad/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+115            android:name="androidx.room.MultiInstanceInvalidationService"
+115-->[androidx.room:room-runtime:2.6.1] /home/xtendoo/.gradle/caches/transforms-3/d4b871677f7ca84824579a1962dd46ad/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+116            android:directBootAware="true"
+116-->[androidx.room:room-runtime:2.6.1] /home/xtendoo/.gradle/caches/transforms-3/d4b871677f7ca84824579a1962dd46ad/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+117            android:exported="false" />
+117-->[androidx.room:room-runtime:2.6.1] /home/xtendoo/.gradle/caches/transforms-3/d4b871677f7ca84824579a1962dd46ad/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+118
+119        <receiver
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+120            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+121            android:directBootAware="false"
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+122            android:enabled="true"
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+123            android:exported="true"
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+124            android:permission="android.permission.DUMP" >
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+126                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+129                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+129-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+130            </intent-filter>
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+132                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+132-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+133            </intent-filter>
+134            <intent-filter>
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+135                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+135-->[androidx.profileinstaller:profileinstaller:1.3.0] /home/xtendoo/.gradle/caches/transforms-3/20fdc5f449a51857d21c008767a0c843/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+136            </intent-filter>
+137        </receiver>
+138    </application>
+139
+140</manifest>

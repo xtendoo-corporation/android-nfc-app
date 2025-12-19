@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="remaining_balance_format">Saldo restante: €%.2f</string>
+    <string name="new_balance_format">Nuevo saldo: €%.2f</string>
+    <string name="balance_format">€%.2f</string>
+    <!-- Formats -->
+
+    <string name="fill_required_fields">Por favor completa todos los campos requeridos</string>
+    <string name="invalid_amount">Monto inválido</string>
+    <string name="bracelet_not_found">Pulsera no encontrada</string>
+    <string name="insufficient_balance">Saldo insuficiente</string>
+    <string name="charge_successful">Cobro realizado exitosamente</string>
+    <string name="bracelet_recharged">Saldo recargado exitosamente</string>
+    <string name="bracelet_created">Pulsera creada exitosamente</string>
+    <string name="logout_confirm">¿Estás seguro que deseas salir?</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancelar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="success">Éxito</string>
+    <string name="error">Error</string>
+    <string name="loading">Cargando...</string>
+    <!-- Messages -->
+
+    <string name="nfc_detected">Pulsera detectada</string>
+    <string name="nfc_ready">Acerca la pulsera NFC</string>
+    <string name="nfc_disabled">NFC desactivado. Por favor actívalo.</string>
+    <string name="nfc_not_available">NFC no disponible en este dispositivo</string>
+    <!-- NFC -->
+
+    <string name="quick_amounts">Montos Rápidos</string>
+    <string name="charge">Cobrar</string>
+    <string name="description">Descripción (opcional)</string>
+    <string name="charge_amount">Monto a Cobrar (€)</string>
+    <string name="current_balance">Saldo Actual</string>
+    <string name="nfc_scan">Escanear NFC</string>
+    <string name="search_bracelet">Buscar Pulsera</string>
+    <string name="welcome_camarero">Bienvenido Camarero</string>
+    <!-- Camarero -->
+
+    <string name="recharge_balance">Recargar Saldo</string>
+    <string name="recharge_amount">Monto a Recargar (€)</string>
+    <string name="search">Buscar</string>
+    <string name="create_bracelet">Crear Pulsera</string>
+    <string name="initial_balance">Saldo Inicial (€)</string>
+    <string name="client_name">Nombre del Cliente (opcional)</string>
+    <string name="bracelet_id">ID de Pulsera</string>
+    <string name="recharge">Recargar</string>
+    <string name="new_bracelet">Nueva Pulsera</string>
+    <string name="welcome_taquilla">Bienvenido Taquilla</string>
+    <!-- Taquilla -->
+
+    <string name="transactions">Transacciones</string>
+    <string name="bracelets">Pulseras</string>
+    <string name="charges_today">Cobros Hoy</string>
+    <string name="deposits_today">Depósitos Hoy</string>
+    <string name="transactions_today">Transacciones Hoy</string>
+    <string name="total_balance">Saldo Total</string>
+    <string name="active_bracelets">Pulseras Activas</string>
+    <string name="total_bracelets">Total Pulseras</string>
+    <string name="stats">Estadísticas</string>
+    <string name="welcome_admin">Bienvenido Administrador</string>
+    <!-- Admin -->
+
+    <string name="camarero">Camarero</string>
+    <string name="taquilla">Taquilla</string>
+    <string name="admin">Administrador</string>
+    <!-- Roles -->
+
+    <string name="already_have_account">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="create_account">Crear Cuenta</string>
+    <string name="role">Rol</string>
+    <string name="name">Nombre</string>
+    <string name="register_title">Crear Cuenta</string>
+    <!-- Register -->
+
+    <string name="logout">Cerrar Sesión</string>
+    <string name="register">Crear cuenta nueva</string>
+    <string name="login">Iniciar Sesión</string>
+    <string name="password">Contraseña</string>
+    <string name="email">Email</string>
+    <string name="login_subtitle">Sistema de pagos para ferias</string>
+    <string name="login_title">Gestión de Pulseras NFC</string>
+    <!-- Login -->
+
+    <string name="app_name">Pulseras NFC</string>
+</resources>
