@@ -34,10 +34,6 @@ class LoginActivity : AppCompatActivity() {
         binding.loginButton.setOnClickListener {
             performLogin()
         }
-
-        binding.registerButton.setOnClickListener {
-            startActivity(Intent(this, RegisterActivity::class.java))
-        }
     }
 
     private fun performLogin() {
@@ -94,7 +90,6 @@ class LoginActivity : AppCompatActivity() {
     private fun showLoading(show: Boolean) {
         binding.progressBar.visibility = if (show) View.VISIBLE else View.GONE
         binding.loginButton.isEnabled = !show
-        binding.registerButton.isEnabled = !show
     }
 
     private fun showError(message: String) {

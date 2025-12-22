@@ -18,6 +18,12 @@ class RegisterActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        val prefsManager = NFCApp.instance.preferencesManager
+        if (prefsManager.userRole != "admin") {
+            Toast.makeText(this, "Solo el administrador puede crear cuentas nuevas", Toast.LENGTH_LONG).show()
+            finish()
+            return
+        }
         binding = ActivityRegisterBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
@@ -30,6 +36,9 @@ class RegisterActivity : AppCompatActivity() {
         val adapter = ArrayAdapter(this, android.R.layout.simple_dropdown_item_1line, roles)
         binding.roleSpinner.setAdapter(adapter)
         binding.roleSpinner.setText(roles[2], false) // Default to camarero
+        binding.roleSpinner.setOnClickListener {
+            binding.roleSpinner.showDropDown()
+        }
     }
 
     private fun setupListeners() {
@@ -84,4 +93,3 @@ class RegisterActivity : AppCompatActivity() {
         Toast.makeText(this, message, Toast.LENGTH_LONG).show()
     }
 }
-

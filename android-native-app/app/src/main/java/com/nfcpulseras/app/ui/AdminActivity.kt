@@ -8,6 +8,7 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import com.nfcpulseras.app.NFCApp
+import com.nfcpulseras.app.R
 import com.nfcpulseras.app.databinding.ActivityAdminBinding
 import kotlinx.coroutines.launch
 import java.util.Locale
@@ -26,6 +27,11 @@ class AdminActivity : AppCompatActivity() {
         setupUI()
         setupListeners()
         loadStats()
+
+        val createUserButton = findViewById<com.google.android.material.button.MaterialButton>(R.id.createUserButton)
+        createUserButton.setOnClickListener {
+            startActivity(Intent(this, RegisterActivity::class.java))
+        }
     }
 
     private fun setupUI() {
@@ -89,4 +95,3 @@ class AdminActivity : AppCompatActivity() {
         Toast.makeText(this, message, Toast.LENGTH_LONG).show()
     }
 }
-
